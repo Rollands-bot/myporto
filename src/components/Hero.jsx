@@ -19,7 +19,7 @@ const Hero = () => {
       >
         <div className="flex items-center gap-3 mb-8">
            <span className="w-3 h-3 bg-brand-orange rounded-full animate-pulse"></span>
-           <span className="font-semibold text-sm tracking-wide uppercase text-gray-500">Based in Indonesia</span>
+           <span className="font-semibold text-sm tracking-wide uppercase text-gray-500">Wahyudiyanto · Based in Indonesia</span>
         </div>
 
         <h1 className="text-display text-5xl md:text-7xl lg:text-8xl mb-8 leading-tight">

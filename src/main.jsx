@@ -4,9 +4,14 @@ import { Analytics } from '@vercel/analytics/react'
 import App from './App.jsx'
 import './index.css'
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+const root = document.getElementById('root')
+const app = (
   <React.StrictMode>
     <App />
     <Analytics />
-  </React.StrictMode>,
+  </React.StrictMode>
 )
+
+// Production builds ship prerendered HTML (scripts/prerender.mjs); the dev server does not.
+if (root.hasChildNodes()) ReactDOM.hydrateRoot(root, app)
+else ReactDOM.createRoot(root).render(app)
