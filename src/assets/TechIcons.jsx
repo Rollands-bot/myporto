@@ -8,7 +8,7 @@ import {
   SiWordpress, SiCloudflare, SiVercel, SiNetlify, SiDocker, SiMysql,
   SiAnthropic, SiOpenai, SiClaude,
   SiAmazonwebservices, SiMeta, SiHuggingface, SiN8N,
-  SiLaravel, SiGo, SiThreedotjs, SiRailway
+  SiLaravel, SiGo, SiThreedotjs, SiRailway, SiNextdotjs, SiHono
 } from 'react-icons/si';
 import { FaMicrosoft } from 'react-icons/fa';
 
@@ -47,6 +47,8 @@ export const LaravelIcon = (props) => <IconWrapper Icon={SiLaravel} color="#FF2D
 export const GolangIcon = (props) => <IconWrapper Icon={SiGo} color="#00ADD8" {...props} />;
 export const ThreeJsIcon = (props) => <IconWrapper Icon={SiThreedotjs} color="#000000" {...props} />;
 export const RailwayIcon = (props) => <IconWrapper Icon={SiRailway} color="#0B0D0E" {...props} />;
+export const NextIcon = (props) => <IconWrapper Icon={SiNextdotjs} color="#000000" {...props} />;
+export const HonoIcon = (props) => <IconWrapper Icon={SiHono} color="#E36002" {...props} />;
 
 // IBM has no entry in react-icons (trademark), so we ship the official 8-bar logo
 // as an inline SVG. Its logo is wide (512x205), so we let width auto-size from the

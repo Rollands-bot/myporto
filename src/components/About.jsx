@@ -4,13 +4,15 @@ import { Award } from 'lucide-react';
 import {
   ReactIcon, NodeIcon, LaravelIcon, GolangIcon, ThreeJsIcon,
   PostgresIcon, MysqlIcon, SupabaseIcon, DockerIcon, AwsIcon,
-  N8nIcon, AnthropicIcon, OpenaiIcon, MetaIcon
+  N8nIcon, AnthropicIcon, OpenaiIcon, MetaIcon, NextIcon, HonoIcon, CloudflareIcon
 } from '../assets/TechIcons';
 
 // Core stack aligned with the CV skill set (full list lives in the tech slider)
 const coreStack = [
   { name: 'React', Icon: ReactIcon },
+  { name: 'Next.js', Icon: NextIcon },
   { name: 'Node.js', Icon: NodeIcon },
+  { name: 'Hono', Icon: HonoIcon },
   { name: 'Laravel', Icon: LaravelIcon },
   { name: 'Golang', Icon: GolangIcon },
   { name: 'Three.js', Icon: ThreeJsIcon },
@@ -18,6 +20,7 @@ const coreStack = [
   { name: 'MySQL', Icon: MysqlIcon },
   { name: 'Supabase', Icon: SupabaseIcon },
   { name: 'Docker', Icon: DockerIcon },
+  { name: 'Cloudflare', Icon: CloudflareIcon },
   { name: 'AWS', Icon: AwsIcon },
   { name: 'n8n', Icon: N8nIcon },
   { name: 'Anthropic', Icon: AnthropicIcon },
@@ -39,7 +42,7 @@ const EXPERIENCE = [
     period: 'Apr 2026 – Present',
     current: true,
     summary:
-      'Building AI chatbots and an omnichannel CRM across Meta (WhatsApp & Instagram), TikTok & YouTube — one dashboard powering customer service for 200+ agents across hundreds of outlets, with agentic intent routing.',
+      'Built HW Connect, an omnichannel CRM that replaced a paid third-party platform: WhatsApp & Instagram in one inbox for 200+ CS and outlet agents, with agentic intent routing and per-outlet WhatsApp cost billing. Also built HW Connect Finance, HW Master Data, and media tools (OTC Tracker, Studio Konten).',
     highlights: ['70% ops cost saved', '85% auto-resolved', 'CSAT 78% → 92%'],
   },
   {
@@ -48,15 +51,15 @@ const EXPERIENCE = [
     period: 'Dec 2025 – Present',
     current: true,
     summary:
-      'Founded a video clipping platform that automatically extracts, clips and distributes short-form content from live streams to TikTok, Reels & Shorts — with AI highlight detection. Built on Golang & React.',
+      'Founded a video clipping platform that automatically extracts, clips and distributes short-form content from live streams to TikTok, Reels & Shorts — with AI highlight detection. Built on Golang & React. Also built KontenIN, a marketplace connecting creators with paying brands.',
     highlights: ['50+ active creators', '1M+ views/month', 'Editing 3h → 45min'],
   },
   {
     role: 'Fullstack Software Engineer',
     company: 'Wearebrand · Bordeaux, France (Remote)',
-    period: 'Apr 2026 – Jun 2026 · Part-time',
+    period: 'Apr 2026 – Nov 2026 · Part-time',
     summary:
-      'Interactive Three.js / React Three Fiber web campaigns for European fashion & lifestyle brands, backed by a Laravel CMS and zero-downtime CI/CD.',
+      'Interactive Three.js / React Three Fiber web campaigns for European fashion & lifestyle brands, backed by a Laravel CMS and zero-downtime CI/CD. Delivered client sites IPMCCS and Noorah Fragrances.',
     highlights: ['+40% engagement', 'Load time 5s → 1.8s'],
   },
   {

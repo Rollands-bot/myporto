@@ -16,7 +16,7 @@ const PROJECTS = [
     category: 'ai',
     tags: ['Agentic AI', 'CRM'],
     description: 'AI chatbots & CRM unifying WhatsApp, Instagram, TikTok & YouTube into one dashboard for 200+ CS agents — 85% of inquiries resolved automatically through agentic intent routing.',
-    tech: ['Meta API', 'LLM Orchestration', 'n8n', 'Node.js', 'PostgreSQL'],
+    tech: ['Meta API', 'LLM Orchestration', 'Hono', 'PostgreSQL', 'n8n'],
     image: '/assets/projects/crm.webp',
     caseStudy: {
       context: 'Holywings Group · AI Specialist · Apr 2026 – present',
@@ -24,9 +24,9 @@ const PROJECTS = [
         'Customer service for hundreds of outlets ran across four social platforms. Conversations were scattered, agents switched between apps, and the same common questions were answered by hand all day.',
       built: [
         'AI chatbots on the Meta API (WhatsApp Business & Instagram), TikTok and YouTube, answering customers from one centralized system.',
-        'An omnichannel CRM that pulls every conversation into a single inbox for real-time monitoring of complaints and inquiries.',
+        'An omnichannel CRM that replaced a paid third-party platform: every conversation in one inbox, round-robin assignment, and hand-off from central CS to outlets.',
         'Agentic intent routing and automatic complaint classification: common questions are answered, the rest go to the right human agent.',
-        'AI agents connected to the internal POS and HRIS for customer history and personalized product recommendations inside the chat.',
+        'Per-outlet WhatsApp cost billing on Meta\'s pricing, reconciled against Meta invoices.',
         'A monitoring dashboard for CSAT, conversation volume and AI response accuracy.',
       ],
       flow: ['WhatsApp · Instagram · TikTok · YouTube', 'Webhook ingest', 'AI agent: intent routing', 'Auto-reply or hand-off', 'Unified CRM inbox'],
@@ -145,6 +145,10 @@ const PROJECTS = [
 ];
 
 const OTHER_WORK = [
+  {
+    title: 'Holywings internal platforms',
+    note: 'HW Connect Finance, HW Master Data, OTC Tracker, Studio Konten · internal tools',
+  },
   {
     title: 'HRIS Pro — Enterprise',
     note: 'Attendance, payroll & recruitment for HR teams · React, Node.js',
@@ -407,6 +411,8 @@ const Projects = () => {
                     </a>
                   ))}
                 </div>
+              ) : !item.link ? (
+                <span className="text-xs font-bold uppercase tracking-wider text-gray-400">Internal</span>
               ) : (
                 <a
                   href={item.link}
